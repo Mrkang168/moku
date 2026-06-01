@@ -1,0 +1,135 @@
+[
+  {
+    "tag": "BUTTON",
+    "text": "我知道了",
+    "href": null,
+    "className": "w-full py-2.5 bg-cyan-500 hover:bg-cyan-400 text-white text-sm font-medium rounded-xl transition-colors",
+    "dataAttrs": {}
+  },
+  {
+    "tag": "BUTTON",
+    "text": "登录",
+    "href": null,
+    "className": "px-4 py-1.5 text-sm font-medium rounded-lg transition-all bg-cyan-500/15 text-cyan-400 border border-cyan-500/30",
+    "dataAttrs": {}
+  },
+  {
+    "tag": "BUTTON",
+    "text": "注册",
+    "href": null,
+    "className": "px-4 py-1.5 text-sm font-medium rounded-lg transition-all text-slate-500 hover:text-slate-300",
+    "dataAttrs": {}
+  },
+  {
+    "tag": "BUTTON",
+    "text": "登 录",
+    "href": null,
+    "className": "w-full py-2.5 text-sm font-bold rounded-lg transition-all disabled:opacity-50 shadow-lg shadow-cyan-500/20 bg-gradient-to-r from-cyan-500 to-blue-500 text-white hover:from-cyan-400 hover:to-blue-400",
+    "dataAttrs": {}
+  },
+  {
+    "tag": "BUTTON",
+    "text": "去注册",
+    "href": null,
+    "className": "text-cyan-500 hover:underline",
+    "dataAttrs": {}
+  },
+  {
+    "tag": "BUTTON",
+    "text": "忘记密码？",
+    "href": null,
+    "className": "text-slate-500 hover:text-slate-400 hover:underline",
+    "dataAttrs": {}
+  },
+  {
+    "tag": "BUTTON",
+    "text": "不登录，直接玩",
+    "href": null,
+    "className": "w-full py-2 text-xs text-slate-600 hover:text-slate-400 transition-colors",
+    "dataAttrs": {}
+  },
+  {
+    "tag": "BUTTON",
+    "text": "117",
+    "href": null,
+    "className": "absolute bottom-20 right-4 z-40 flex items-center gap-1.5 px-3.5 py-2 rounded-full backdrop-blur-md border transition-all active:scale-90 bg-black/40 border-white/20 text-white/80 opacity-60",
+    "dataAttrs": {}
+  },
+  {
+    "tag": "BUTTON",
+    "text": "详情",
+    "href": null,
+    "className": "flex-1 flex items-center justify-center gap-1.5 py-3 text-sm font-medium border-b-2 transition-colors text-cyan-400 border-cyan-400",
+    "dataAttrs": {}
+  },
+  {
+    "tag": "BUTTON",
+    "text": "评论 10",
+    "href": null,
+    "className": "flex-1 flex items-center justify-center gap-1.5 py-3 text-sm font-medium border-b-2 transition-colors text-slate-500 border-transparent",
+    "dataAttrs": {}
+  },
+  {
+    "tag": "BUTTON",
+    "text": "设置",
+    "href": null,
+    "className": "flex-1 flex items-center justify-center gap-1.5 py-3 text-sm font-medium border-b-2 transition-colors text-slate-500 border-transparent",
+    "dataAttrs": {}
+  },
+  {
+    "tag": "BUTTON",
+    "text": "展开全部",
+    "href": null,
+    "className": "text-cyan-400 text-xs mt-2 font-medium",
+    "dataAttrs": {}
+  },
+  {
+    "tag": "BUTTON",
+    "text": "开始阅读",
+    "href": null,
+    "className": "jsx-9e264a03cafb54a w-full flex items-center justify-center gap-2 py-4 bg-gradient-to-r from-cyan-600 to-cyan-500 text-white font-bold text-lg rounded-xl shadow-lg shadow-cyan-500/25 active:scale-[0.98] transition-transform",
+    "dataAttrs": {}
+  },
+  {
+    "tag": "BUTTON",
+    "text": "返回首页",
+    "href": null,
+    "className": "flex items-center gap-2 text-slate-400 hover:text-white transition-colors group",
+    "dataAttrs": {}
+  },
+  {
+    "tag": "BUTTON",
+    "text": "117",
+    "href": null,
+    "className": "flex items-center gap-1.5 transition-all duration-200 text-slate-500 hover:text-pink-400 opacity-50 cursor-not-allowed",
+    "dataAttrs": {}
+  },
+  {
+    "tag": "BUTTON",
+    "text": "详情",
+    "href": null,
+    "className": "flex items-center gap-1.5 px-5 py-3 text-sm font-medium border-b-2 transition-colors text-cyan-400 border-cyan-400",
+    "dataAttrs": {}
+  },
+  {
+    "tag": "BUTTON",
+    "text": "评论 10",
+    "href": null,
+    "className": "flex items-center gap-1.5 px-5 py-3 text-sm font-medium border-b-2 transition-colors text-slate-500 border-transparent hover:text-slate-300",
+    "dataAttrs": {}
+  },
+  {
+    "tag": "BUTTON",
+    "text": "设置",
+    "href": null,
+    "className": "flex items-center gap-1.5 px-5 py-3 text-sm font-medium border-b-2 transition-colors text-slate-500 border-transparent hover:text-slate-300",
+    "dataAttrs": {}
+  },
+  {
+    "tag": "BUTTON",
+    "text": "开始阅读",
+    "href": null,
+    "className": "group relative w-full flex items-center justify-center gap-3 px-8 py-5 bg-gradient-to-r from-cyan-600 to-cyan-500 text-white font-bold text-xl rounded-xl hover:from-cyan-500 hover:to-cyan-400 transition-all shadow-lg shadow-cyan-500/25 hover:shadow-cyan-500/40 overflow-hidden",
+    "dataAttrs": {}
+  }
+]

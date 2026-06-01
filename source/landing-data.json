@@ -1,0 +1,103 @@
+{
+  "title": "修仙模拟器｜无限轮回篇 | MOKU AI互动平台",
+  "bodyText": "宝宝们可以直接站内支付啦：我的->充值\n站内已接入支付宝支付，微信支付暂不支持\n\n微信支付：在微信闲鱼小程序搜 “moku文游”\n或者加微信群直接拿链接下单哦\n我知道了\n登录\n注册\n登 录\n\n还没有账号？去注册\n\n忘记密码？\n\n不登录，直接玩\n返回首页\nMOKU\n修仙模拟器｜无限轮回篇\n修仙仙侠\n6158\n10\n117\n详情\n评论 10\n设置\n意外穿越修仙界，16岁觉醒轮回人生系统，身负阴阳混沌体，可通过双修淬炼灵根、加速修行。每世死亡或寿尽即可重生，继承灵根与特性词条，开启全新人生。开局身份、性格、地域完全随机，可能是天之骄子，也可能是卑微弃子。在这个分凡域、外域、内域与妖魔潜伏的广袤世界，你将邂逅性格各异的可攻略角色：清冷剑修、偏执天才、神秘麒麟、穿越同乡、纯情狐君、孤傲魔主……他们的爱意可能带来甜蜜，也可能引发修罗场。修炼、渡劫、探索、恋爱，在无数次轮回中积累力量。你的终极目标，是在某一世突破飞升，打破轮回枷锁，真正掌控自己的命运。是沦为他人炉鼎，还是成为俯瞰众生的仙尊？一切，由你书写。\n开始阅读\nMOKU",
+  "buttons": [
+    {
+      "text": "我知道了",
+      "href": null,
+      "className": "w-full py-2.5 bg-cyan-500 hover:bg-cyan-400 text-white text-sm font-medium rounded-xl transition-colors"
+    },
+    {
+      "text": "登录",
+      "href": null,
+      "className": "px-4 py-1.5 text-sm font-medium rounded-lg transition-all bg-cyan-500/15 text-cyan-400 border border-cyan-500/30"
+    },
+    {
+      "text": "注册",
+      "href": null,
+      "className": "px-4 py-1.5 text-sm font-medium rounded-lg transition-all text-slate-500 hover:text-slate-300"
+    },
+    {
+      "text": "登 录",
+      "href": null,
+      "className": "w-full py-2.5 text-sm font-bold rounded-lg transition-all disabled:opacity-50 shadow-lg shadow-cyan-500/20 bg-gradient-to-r from-cyan-500 to-blue-500 text-white hover:from-cyan-400 hover:to-blue-400"
+    },
+    {
+      "text": "去注册",
+      "href": null,
+      "className": "text-cyan-500 hover:underline"
+    },
+    {
+      "text": "忘记密码？",
+      "href": null,
+      "className": "text-slate-500 hover:text-slate-400 hover:underline"
+    },
+    {
+      "text": "不登录，直接玩",
+      "href": null,
+      "className": "w-full py-2 text-xs text-slate-600 hover:text-slate-400 transition-colors"
+    },
+    {
+      "text": "117",
+      "href": null,
+      "className": "absolute bottom-20 right-4 z-40 flex items-center gap-1.5 px-3.5 py-2 rounded-full backdrop-blur-md border transition-all active:scale-90 bg-black/40 border-white/20 text-white/80 opacity-60"
+    },
+    {
+      "text": "详情",
+      "href": null,
+      "className": "flex-1 flex items-center justify-center gap-1.5 py-3 text-sm font-medium border-b-2 transition-colors text-cyan-400 border-cyan-400"
+    },
+    {
+      "text": "评论 10",
+      "href": null,
+      "className": "flex-1 flex items-center justify-center gap-1.5 py-3 text-sm font-medium border-b-2 transition-colors text-slate-500 border-transparent"
+    },
+    {
+      "text": "设置",
+      "href": null,
+      "className": "flex-1 flex items-center justify-center gap-1.5 py-3 text-sm font-medium border-b-2 transition-colors text-slate-500 border-transparent"
+    },
+    {
+      "text": "展开全部",
+      "href": null,
+      "className": "text-cyan-400 text-xs mt-2 font-medium"
+    },
+    {
+      "text": "开始阅读",
+      "href": null,
+      "className": "jsx-9e264a03cafb54a w-full flex items-center justify-center gap-2 py-4 bg-gradient-to-r from-cyan-600 to-cyan-500 text-white font-bold text-lg rounded-xl shadow-lg shadow-cyan-500/25 active:scale-[0.98] transition-transform"
+    },
+    {
+      "text": "返回首页",
+      "href": null,
+      "className": "flex items-center gap-2 text-slate-400 hover:text-white transition-colors group"
+    },
+    {
+      "text": "117",
+      "href": null,
+      "className": "flex items-center gap-1.5 transition-all duration-200 text-slate-500 hover:text-pink-400 opacity-50 cursor-not-allowed"
+    },
+    {
+      "text": "详情",
+      "href": null,
+      "className": "flex items-center gap-1.5 px-5 py-3 text-sm font-medium border-b-2 transition-colors text-cyan-400 border-cyan-400"
+    },
+    {
+      "text": "评论 10",
+      "href": null,
+      "className": "flex items-center gap-1.5 px-5 py-3 text-sm font-medium border-b-2 transition-colors text-slate-500 border-transparent hover:text-slate-300"
+    },
+    {
+      "text": "设置",
+      "href": null,
+      "className": "flex items-center gap-1.5 px-5 py-3 text-sm font-medium border-b-2 transition-colors text-slate-500 border-transparent hover:text-slate-300"
+    },
+    {
+      "text": "开始阅读",
+      "href": null,
+      "className": "group relative w-full flex items-center justify-center gap-3 px-8 py-5 bg-gradient-to-r from-cyan-600 to-cyan-500 text-white font-bold text-xl rounded-xl hover:from-cyan-500 hover:to-cyan-400 transition-all shadow-lg shadow-cyan-500/25 hover:shadow-cyan-500/40 overflow-hidden"
+    }
+  ],
+  "links": [],
+  "metaDesc": "意外穿越修仙界，16岁觉醒轮回人生系统，身负阴阳混沌体，可通过双修淬炼灵根、加速修行。每世死亡或寿尽即可重生，继承灵根与特性词条，开启全新人生。开局身份、性格、地域完全随机，可能是天之骄子，也可能是卑微弃子。在这个分凡域、外域、内域与妖魔潜伏的广袤世界，你将邂逅性格各异的可攻略角色：清冷剑修、偏执天才、神秘麒麟、穿越同乡、纯情狐君、孤傲魔主……他们的爱意可能带来甜蜜，也可能引发修罗场。修炼、渡劫、探索、恋爱，在无数次轮回中积累力量。你的终极目标，是在某一世突破飞升，打破轮回枷锁，真正掌控自己的命运。是沦为他人炉鼎，还是成为俯瞰众生的仙尊？一切，由你书写。"
+}
